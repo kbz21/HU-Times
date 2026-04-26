@@ -1,0 +1,94 @@
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "Gabaa Addunyaa Kaampaanii Teeknooloojii Guddinaan Ol Ka'e",
+      "description": "Gabaa istookii addunyaa kaampaanii teeknooloojii bu'aa gaarii raportii godhateen guddina guddaa argisiiseera.",
+      "fullText": "Gabaa istookii addunyaa Wiixata guddina guddaa argisiiseera. Kaampaaniiwwan teeknooloojii gurguddaan bu'aa eeggamuu ol ta'e raportii godhaniiru.\n\nDow Jones Industrial Average 450 qabxii ol ka'eera, S&P 500 immoo dhibbeentaa 2.3 guddateraa.\n\nXiinxaltoonni haala kana fooyya'a mallattoolee diinagdee wajjin walqabsiisu.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=1",
+      "date": "Guraandhala 19, 2017"
+    },
+    {
+      "id": 2,
+      "title": "Marii Nagaa Waldhabdee Yeroo Dheeraa Keessa Itti Fufa",
+      "description": "Mariin dimookiraasii ji'a jeequmsaa booda gidduu biyyoota lamaatti itti fufa.",
+      "fullText": "Mariin nagaa har'a Geneva keessatti itti fufa. Bakka bu'oonni garee lamaanii yeroo jalqabaaf ji'a jahaa booda wal argiiru.\n\nGareen lamaanuu dhimmoolee ijoo irratti mari'achuuf fedhii qabu. Hawaasni addunyaa guddina kana gammachuudhaan simateera.",
+      "category": "international",
+      "imageUrl": "https://picsum.photos/800/400?random=2",
+      "date": "Guraandhala 18, 2017"
+    },
+    {
+      "id": 3,
+      "title": "Kuusaa Anniisaa Haaromsaa Keessatti Guddina Guddaa",
+      "description": "Saayintistoonni teeknooloojii baatirii haaraa kan anniisaa aduu fi qilleensaa amanamaa taasifamu hojjetaniiru.",
+      "fullText": "Qorattoonni yuunivarsiitii beekamaa keessatti guddina teeknooloojii kuusaa anniisaa labsameera.\n\nDizaayiniin baatirii soolid-steetii haaraan dandeettii baatirii liitiiyem-aayonii ammaa dachaa sadii ol ta'e kenna.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=3",
+      "date": "Guraandhala 17, 2017"
+    },
+    {
+      "id": 4,
+      "title": "Bu'aan Filannoo Seenaa Hawaasummaa Jijjiire",
+      "description": "Filattoonni filannoo biyyaalessaa keessatti bu'aa ajaa'ibsiisaa galmeessaniiru.",
+      "fullText": "Bu'aan filannoo biyyaalessaa xumurameera, kunis hawaasummaa keessatti jijjiirama guddaa argisiisa. Hirmaannaan filattootaa dhibbeentaa 78 gaheera.\n\nMootummaan haaraan fooyya'a diinagdee fi fayyaa irratti xiyyeeffachuuf waadaa galeera.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=4",
+      "date": "Guraandhala 16, 2017"
+    },
+    {
+      "id": 5,
+      "title": "Shaampiyoononni Olompikii Injifannoodhaan Deebi'an",
+      "description": "Gareen Olompikii biyyaalessaa medaaliyaa riikardii wajjin biyyaatti yeroo deebi'an simannaa gootaa argataniiru.",
+      "fullText": "Kumni deggertootaa garee Olompikii simachuuf daandiiwwan guutaniiru. Gareen kun medaaliyaa 45 kan 18 warqii dabalatee injifateera.\n\nPaaradeen injifannoo magaalaa guddoo keessatti gaggeeffame. Qondaalonni ispoortii kutannoo atileetota jajaniiru.",
+      "category": "sport",
+      "imageUrl": "https://picsum.photos/800/400?random=5",
+      "date": "Guraandhala 15, 2017"
+    },
+    {
+      "id": 6,
+      "title": "Imaammata Diinagdee Haaraa Daldaala Xiqqaa Gargaaruuf",
+      "description": "Mootummaan daldaala xiqqaa gibiraan fi danbii salphaadhaan deggaruuf paakeejii diinagdee bal'aa ifa godheera.",
+      "fullText": "Paakeejiin diinagdee daldaalota hojjettoota 50 ol hin qabneef gibira irraa bilisa ta'uu dabalata.\n\nAbbootiin daldaala xiqqaa kaka'umsa kana gammachuudhaan simataniiru. Tarkaanfioonni ji'a dhufu irraa hojiirra oolu.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=6",
+      "date": "Guraandhala 14, 2017"
+    },
+    {
+      "id": 7,
+      "title": "Gumii Qilleensaa Waliigaltee Seenaa Gahe",
+      "description": "Hoggantoonni addunyaa waliigaltee haaraa kan kaarboonii hir'isuuf galiiwwan ol'aanaa kaayyeeffate mallatteessaniiru.",
+      "fullText": "Waliigalteen kun biyyoota 195 kan mallatteesse yoo ta'u, galiiwwan dirqamaa gadi lakkifama gaasii gurraacha hir'isuuf kaa'a.\n\nGareewwan eegumsa naannoo waliigaltee kana of eeggannoodhaan simataniiru. Kun booda Waliigaltee Paarisii waliigaltee qilleensaa guddaadha.",
+      "category": "international",
+      "imageUrl": "https://picsum.photos/800/400?random=7",
+      "date": "Guraandhala 13, 2017"
+    },
+    {
+      "id": 8,
+      "title": "Fayyaa Keessatti Argannoo: AI Dhukkuboota Qorata",
+      "description": "Sirni Artificial Intelligence haaraan iskaanii fi bu'aa qormaataa irraa dhukkuboota adda baasuuf sirrummaa dinqisiisaa argisiiseera.",
+      "fullText": "Sirni AI kun fakkiiwwan fayyaa irraa dhukkuboota dhibbeentaa 95 sirrummaadhaan adda baaseera.\n\nHospitaalonni teeknooloojii kana qorachuu jalqabaniiru. Ogeeyyiin fayyaa AI doktoorota gargaara garuu hin bakka bu'u jedhu.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=8",
+      "date": "Guraandhala 12, 2017"
+    },
+    {
+      "id": 9,
+      "title": "Ergama Hawaaf Pilaaneetii Dachii Fakkaattu Argate",
+      "description": "Astiroonomerootni sirna urjii dhiyoo keessaa pilaaneetii haaraa adda baasaniiru.",
+      "fullText": "Pilaaneetiin haaraan dachii dachaa 1.5 ta'a. Pilaaneetiin kun fageenya bishaan dhangala'aa jiraachuu danda'u irratti argama.\n\nArgannoon kun daataa telescope hawaa baay'ee fayyadamuun argame. Saayintistoonni kun jireenyaaf filatamaa jedhu.",
+      "category": "international",
+      "imageUrl": "https://picsum.photos/800/400?random=9",
+      "date": "Guraandhala 11, 2017"
+    },
+    {
+      "id": 10,
+      "title": "Feestivaalli Aadaa Addaddummaa Kabaja",
+      "description": "Feestivaalli Aadaa Addunyaa waggaa agarsiisota aadaa 100 ol ta'an waliin banameera.",
+      "fullText": "Feestivaalli kun muuziqaa, daalala, nyaataa fi aartii addunyaa guutuu irraa agarsiisa.\n\nQopheessitoonni torban keessatti daawwattoota miliyoona lama ol eegu. Feestivaalli kun waliigaluu aadaa guddisuuf kaayyeffate.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=10",
+      "date": "Guraandhala 10, 2017"
+    }
+  ]
+}

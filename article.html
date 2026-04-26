@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article - HUTimes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/main.css">
+  <link rel="stylesheet" href="style/article.css">
+</head>
+<body>
+  <header class="sticky-header">
+    <div class="header-top">
+      <a href="index.html" class="site-logo">HUTimes</a>
+      <div class="header-actions">
+        <select id="languageSelect" class="lang-select" aria-label="Select language">
+          <option value="en">English</option>
+          <option value="am">አማርኛ</option>
+          <option value="or">Afaan Oromo</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="article-container">
+      <a href="index.html" class="back-button">Back to News</a>
+      <div class="loading-spinner" id="articleLoading">
+        <div class="spinner"></div>
+      </div>
+      <article class="article-detail" id="articleDetail" style="display: none;">
+        <img id="articleImage" class="article-image" src="" alt="">
+        <div class="article-content">
+          <span id="articleCategory" class="article-category"></span>
+          <h1 id="articleTitle" class="article-title"></h1>
+          <div id="articleDate" class="article-meta"></div>
+          <p id="articleDescription" class="article-description"></p>
+          <div id="articleFullText" class="article-fulltext"></div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2026 HUTimes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/article.js"></script>
+</body>
+</html>

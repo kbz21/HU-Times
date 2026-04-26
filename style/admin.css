@@ -1,0 +1,40 @@
+/* admin.css - Admin panel styles */
+.admin-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.admin-container h1 {
+  font-family: var(--font-title);
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.admin-subtitle {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.admin-form {
+  background: var(--white);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.admin-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+@media (max-width: 480px) {
+  .admin-form {
+    padding: 20px;
+  }
+  
+  .admin-container h1 {
+    font-size: 1.8rem;
+  }
+}

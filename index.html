@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HUTimes - News That Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <!-- Always visible sticky header -->
+  <header class="top-header" id="topHeader">
+    <div class="header-top">
+      <a href="index.html" class="site-logo">HUTimes</a>
+      <div class="header-actions">
+        <select id="languageSelect" class="lang-select" aria-label="Select language">
+          <option value="en">English</option>
+          <option value="am">አማርኛ</option>
+          <option value="or">Afaan Oromo</option>
+        </select>
+       
+      </div>
+    </div>
+  </header>
+
+  <!-- Scrollable header with nav and search -->
+  <div class="scroll-header" id="scrollHeader">
+    <nav class="nav-wrapper">
+      <div class="nav-scroll">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#" class="nav-link active" data-category="all" id="navAll">All News</a></li>
+          <li><a href="#" class="nav-link" data-category="domestic" id="navDomestic">Domestic</a></li>
+          <li><a href="#" class="nav-link" data-category="international" id="navInternational">International</a></li>
+          <li><a href="#" class="nav-link" data-category="sport" id="navSport">Sport</a></li>
+          <li><a href="#" class="nav-link" data-category="business" id="navBusiness">Business</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="search-bar">
+      <div class="search-container">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search news by title..." aria-label="Search news">
+        <span class="search-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <section class="highlight-section">
+      <div class="section-label" id="topStoriesLabel">Top Stories</div>
+      <div class="loading-spinner" id="loadingHighlight">
+        <div class="spinner"></div>
+      </div>
+      <div class="highlight-grid" id="highlightGrid"></div>
+    </section>
+
+    <section class="news-section">
+      <div class="section-header">
+        <h2 id="categoryTitle">Latest News</h2>
+      </div>
+      <div class="loading-spinner" id="loadingNews">
+        <div class="spinner"></div>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>HUTimes</h3>
+        <p id="footerDesc">Delivering trusted news from around the world, 24 hours a day.</p>
+      </div>
+      <div class="footer-section">
+        <h4 id="footerQuickLinks">Quick Links</h4>
+        <ul>
+          <li><a href="#" id="footerAbout">About Us</a></li>
+          <li><a href="#" id="footerContact">Contact</a></li>
+          <li><a href="#" id="footerPrivacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4 id="footerCategories">Categories</h4>
+        <ul>
+          <li><a href="#" id="footerDomestic">Domestic</a></li>
+          <li><a href="#" id="footerInternational">International</a></li>
+          <li><a href="#" id="footerSport">Sport</a></li>
+          <li><a href="#" id="footerBusiness">Business</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p id="footerCopyright">&copy; 2026 HUTimes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

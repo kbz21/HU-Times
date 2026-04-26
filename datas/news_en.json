@@ -1,0 +1,202 @@
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "Global Markets Rally as Tech Stocks Surge",
+      "description": "Stock markets worldwide experienced significant gains as technology companies reported better-than-expected earnings, boosting investor confidence across sectors.",
+      "fullText": "Global stock markets rallied on Monday as major technology companies reported earnings that exceeded analyst expectations. The surge was led by semiconductor and artificial intelligence firms.\n\nThe Dow Jones Industrial Average gained 450 points, while the S&P 500 rose 2.3 percent. European markets also posted strong gains, with the FTSE 100 up 1.8 percent.\n\nAnalysts attribute the positive momentum to improving economic indicators and expectations of favorable monetary policy decisions in the coming months.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=1",
+      "date": "April 19, 2026"
+    },
+    {
+      "id": 2,
+      "title": "Peace Talks Resume in Long-standing Conflict",
+      "description": "Diplomatic negotiations have resumed between the two nations after months of tension, with international mediators expressing cautious optimism about reaching a resolution.",
+      "fullText": "Peace negotiations resumed in Geneva today as representatives from both sides met for the first time in six months. The talks are being facilitated by United Nations mediators.\n\nBoth delegations have indicated willingness to discuss key issues including territorial disputes and economic cooperation. The international community has welcomed the development.\n\nThe talks are expected to continue for several weeks, with working groups focusing on specific areas of disagreement.",
+      "category": "international",
+      "imageUrl": "https://picsum.photos/800/400?random=2",
+      "date": "April 18, 2026"
+    },
+    {
+      "id": 3,
+      "title": "Breakthrough in Renewable Energy Storage",
+      "description": "Scientists have developed a new battery technology that could revolutionize renewable energy storage, making solar and wind power more reliable and accessible.",
+      "fullText": "Researchers at a leading university have announced a breakthrough in energy storage technology that could dramatically reduce the cost of renewable energy systems.\n\nThe new solid-state battery design offers triple the capacity of current lithium-ion batteries while being safer and more environmentally friendly.\n\nIndustry experts say this development could accelerate the transition to renewable energy and help countries meet their climate goals.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=3",
+      "date": "April 17, 2026"
+    },
+    {
+      "id": 4,
+      "title": "Historic Election Results Reshape Political Landscape",
+      "description": "Voters delivered a surprising outcome in the national elections, with record turnout leading to significant changes in the political balance of power.",
+      "fullText": "The national election results have been finalized, showing a dramatic shift in the political landscape. Voter turnout reached historic levels at 78 percent.\n\nThe new government has promised to focus on economic reform, healthcare improvement, and infrastructure development.\n\nPolitical analysts are calling this one of the most significant elections in recent history.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=4",
+      "date": "April 16, 2026"
+    },
+    {
+      "id": 5,
+      "title": "Olympic Champions Return to Victory Parade",
+      "description": "The national Olympic team received a hero's welcome as they returned home with a record medal haul from the Summer Games.",
+      "fullText": "Thousands of fans lined the streets to welcome home the Olympic team after their most successful Games in history. The team won 45 medals including 18 gold.\n\nThe victory parade traveled through the capital city, with athletes greeted by cheering crowds and national celebrations.\n\nSports officials praised the athletes' dedication and said investment in youth programs had paid off.",
+      "category": "sport",
+      "imageUrl": "https://picsum.photos/800/400?random=5",
+      "date": "April 15, 2026"
+    },
+    {
+      "id": 6,
+      "title": "New Economic Policy Aims to Boost Small Business",
+      "description": "The government has unveiled a comprehensive economic package designed to support small businesses through tax incentives and reduced regulatory requirements.",
+      "fullText": "The economic package includes tax breaks for businesses with fewer than 50 employees, simplified licensing procedures, and increased access to government contracts.\n\nSmall business owners have welcomed the initiative, saying it will help them compete with larger corporations. The measures are expected to take effect next month.\n\nEconomists project the policy could create up to 500,000 new jobs over the next three years.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=6",
+      "date": "April 14, 2026"
+    },
+    {
+      "id": 7,
+      "title": "Climate Summit Reaches Landmark Agreement",
+      "description": "World leaders have signed a historic agreement at the climate summit, committing to more ambitious targets for reducing carbon emissions by 2035.",
+      "fullText": "The agreement, signed by 195 countries, sets binding targets for reducing greenhouse gas emissions and provides funding for developing nations to transition to clean energy.\n\nEnvironmental groups have cautiously welcomed the deal while urging swift implementation. The agreement includes mechanisms for monitoring progress.\n\nThis is being described as the most significant climate agreement since the Paris Accord.",
+      "category": "international",
+      "imageUrl": "https://picsum.photos/800/400?random=7",
+      "date": "April 13, 2026"
+    },
+    {
+      "id": 8,
+      "title": "Innovation in Healthcare: AI Diagnoses Diseases",
+      "description": "A new artificial intelligence system has demonstrated remarkable accuracy in diagnosing medical conditions from scans and test results.",
+      "fullText": "The AI system, developed by a team of medical researchers and computer scientists, correctly identified diseases from medical imaging with 95 percent accuracy.\n\nHospitals are now piloting the technology to assist doctors in making faster and more accurate diagnoses. The system can analyze thousands of images in minutes.\n\nMedical professionals emphasize that AI will augment rather than replace human doctors.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=8",
+      "date": "April 12, 2026"
+    },
+    {
+      "id": 9,
+      "title": "Space Mission Discovers Earth-like Planet",
+      "description": "Astronomers have identified a new planet in the habitable zone of a nearby star system, raising possibilities for future exploration.",
+      "fullText": "The new planet, designated Kepler-452c, is approximately 1.5 times the size of Earth and orbits its star at a distance that could allow liquid water to exist.\n\nThe discovery was made using data from multiple space telescopes. The planet is located about 1,400 light-years from Earth.\n\nScientists say this is one of the most promising candidates for hosting life found to date.",
+      "category": "international",
+      "imageUrl": "https://picsum.photos/800/400?random=9",
+      "date": "April 11, 2026"
+    },
+    {
+      "id": 10,
+      "title": "Cultural Festival Celebrates Diversity Worldwide",
+      "description": "The annual World Cultural Festival opened with spectacular performances representing traditions from over 100 different cultures and communities.",
+      "fullText": "The festival features music, dance, food, and art from diverse cultures around the globe. Organizers expect over two million visitors during the week-long event.\n\nHighlights include traditional performances, workshops, and an international food market featuring cuisines from every continent.\n\nThe festival aims to promote understanding and appreciation of cultural diversity.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=10",
+      "date": "April 10, 2026"
+    },
+    {
+      "id": 11,
+      "title": "Trade Deal Signed Between Major Economies",
+      "description": "Two of the world's largest economies have signed a comprehensive trade agreement that will reduce tariffs and increase bilateral trade by an estimated 30 percent.",
+      "fullText": "The agreement was signed after two years of negotiations and covers goods, services, and intellectual property. Tariffs will be phased out over a five-year period.\n\nBusiness groups have praised the deal, saying it will create opportunities for companies of all sizes. The agreement also includes provisions for labor and environmental standards.\n\nEconomic analysts project the deal could add $500 billion to the global economy.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=11",
+      "date": "April 9, 2026"
+    },
+    {
+      "id": 12,
+      "title": "Revolutionary Transportation System Unveiled",
+      "description": "A new high-speed transportation system promises to connect major cities in half the current travel time using advanced magnetic levitation technology.",
+      "fullText": "The transportation system uses magnetic levitation to achieve speeds of up to 600 kilometers per hour while consuming significantly less energy than traditional rail.\n\nThe first route will connect two major metropolitan areas, reducing travel time from four hours to just 90 minutes. Construction is expected to begin next year.\n\nTransportation experts say this could revolutionize intercity travel and reduce carbon emissions from the transport sector.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=12",
+      "date": "April 8, 2026"
+    },
+    {
+      "id": 13,
+      "title": "Education Reform Promises Equal Opportunities",
+      "description": "A comprehensive education reform package aims to provide equal access to quality education for all students regardless of their background or location.",
+      "fullText": "The reform includes increased funding for schools in underserved areas, improved teacher training programs, and expanded access to digital learning resources.\n\nThe government has committed $50 billion over the next decade to implement the reforms. Education advocates have welcomed the initiative.\n\nPilot programs in several regions have already shown promising results with improved student outcomes.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=13",
+      "date": "April 7, 2026"
+    },
+    {
+      "id": 14,
+      "title": "Wildlife Conservation Efforts Show Success",
+      "description": "Conservation programs have led to the recovery of several endangered species, with populations increasing for the first time in decades.",
+      "fullText": "Species including the mountain gorilla, giant panda, and several whale species have shown significant population growth thanks to sustained conservation efforts.\n\nProtected areas have been expanded, and anti-poaching measures have been strengthened with the help of local communities.\n\nConservationists say this demonstrates that dedicated efforts can reverse biodiversity loss.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=14",
+      "date": "April 6, 2026"
+    },
+    {
+      "id": 15,
+      "title": "Tech Giants Announce Major Collaboration",
+      "description": "Leading technology companies have announced a joint initiative to develop open standards for artificial intelligence, aiming to ensure safety and interoperability.",
+      "fullText": "The collaboration includes the top five technology firms who have agreed to share research and establish common protocols for AI development.\n\nThe initiative focuses on ensuring AI systems are safe, transparent, and beneficial to society. Industry analysts say this is an unprecedented level of cooperation.\n\nThe companies plan to publish their first set of standards within six months.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=15",
+      "date": "April 5, 2026"
+    },
+    {
+      "id": 16,
+      "title": "Sports League Expansion Creates New Teams",
+      "description": "The professional sports league has announced plans to add four new teams, expanding into new markets and creating thousands of jobs.",
+      "fullText": "The expansion will bring professional sports to cities that have long sought teams. The new franchises are expected to begin play within two years.\n\nThe league conducted extensive market research before selecting the expansion cities. Local officials have celebrated the announcements.\n\nThe expansion is expected to generate significant economic benefits for the host cities.",
+      "category": "sport",
+      "imageUrl": "https://picsum.photos/800/400?random=16",
+      "date": "April 4, 2026"
+    },
+    {
+      "id": 17,
+      "title": "Banking Sector Embraces Digital Transformation",
+      "description": "Major banks are accelerating their digital transformation efforts, introducing new online and mobile services that are changing how customers manage their finances.",
+      "fullText": "The digital banking revolution includes AI-powered financial advisors, instant international transfers, and enhanced security features using biometric authentication.\n\nCustomers are responding positively, with digital banking usage increasing by 45 percent over the past year alone.\n\nBank executives say the investments in technology are essential to remain competitive in an evolving financial landscape.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=17",
+      "date": "April 3, 2026"
+    },
+    {
+      "id": 18,
+      "title": "Agricultural Innovation Addresses Food Security",
+      "description": "New farming techniques and crop varieties are helping to increase food production while reducing water usage and environmental impact.",
+      "fullText": "Agricultural researchers have developed drought-resistant crop varieties and precision farming methods that optimize resource use.\n\nThese innovations are being deployed in regions facing food security challenges, with promising early results showing yield increases of up to 40 percent.\n\nThe United Nations Food and Agriculture Organization has endorsed the approaches as potential solutions to global hunger.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=18",
+      "date": "April 2, 2026"
+    },
+    {
+      "id": 19,
+      "title": "Tourism Industry Sees Record Growth Numbers",
+      "description": "International tourism has rebounded strongly, with visitor numbers exceeding pre-pandemic levels and generating record revenue for the hospitality sector.",
+      "fullText": "The tourism surge is being driven by increased connectivity, simplified visa processes, and growing middle classes in emerging economies.\n\nPopular destinations are seeing record visitor numbers, leading to investments in infrastructure and new attractions.\n\nThe industry is expected to continue growing, with projections showing 10 percent annual growth over the next five years.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=19",
+      "date": "April 1, 2026"
+    },
+    {
+      "id": 20,
+      "title": "Scientific Discovery Changes Understanding of Physics",
+      "description": "A groundbreaking experiment has confirmed a long-theorized particle behavior, potentially opening new frontiers in our understanding of the universe.",
+      "fullText": "The discovery was made at the Large Hadron Collider, where scientists observed a rare particle interaction that had been predicted but never confirmed.\n\nThe finding could have implications for our understanding of dark matter, quantum mechanics, and the fundamental laws of physics.\n\nPhysicists around the world are calling this one of the most important discoveries of the decade.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=20",
+      "date": "March 31, 2026"
+    },
+    {
+      "id": 21,
+      "title": "Local Communities Win Environmental Battle",
+      "description": "Community activists have successfully campaigned against industrial development in sensitive ecological areas, setting a precedent for grassroots environmental action.",
+      "fullText": "The campaign involved local residents, environmental organizations, and legal experts working together to protect wetlands and forest areas.\n\nThe decision by authorities to reject the development permits is being celebrated as a victory for community-led environmental protection.\n\nSimilar movements in other regions are drawing inspiration from this success.",
+      "category": "domestic",
+      "imageUrl": "https://picsum.photos/800/400?random=21",
+      "date": "March 30, 2026"
+    },
+    {
+      "id": 22,
+      "title": "Fashion Industry Shifts to Sustainable Practices",
+      "description": "Major fashion brands are adopting sustainable materials and ethical production methods in response to growing consumer demand for environmentally responsible products.",
+      "fullText": "The fashion industry, long criticized for its environmental impact, is undergoing a significant transformation toward sustainability.\n\nBrands are using recycled materials, reducing water consumption, and ensuring fair labor practices throughout their supply chains.\n\nConsumer surveys show that sustainability is now a key factor in purchasing decisions for the majority of shoppers.",
+      "category": "business",
+      "imageUrl": "https://picsum.photos/800/400?random=22",
+      "date": "March 29, 2026"
+    }
+  ]
+}
