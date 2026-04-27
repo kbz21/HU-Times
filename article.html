@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="style/article.css">
 </head>
 <body>
-  <header class="sticky-header">
+  <header class="top-header" id="topHeader">
     <div class="header-top">
       <a href="index.html" class="site-logo">HUTimes</a>
       <div class="header-actions">
@@ -26,14 +26,19 @@
 
   <main class="main-content">
     <div class="article-container">
-      <a href="index.html" class="back-button">Back to News</a>
+      <a href="index.html" class="back-button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span id="backText">Back to News</span>
+      </a>
       <div class="loading-spinner" id="articleLoading">
         <div class="spinner"></div>
       </div>
       <article class="article-detail" id="articleDetail" style="display: none;">
         <img id="articleImage" class="article-image" src="" alt="">
         <div class="article-content">
-          <span id="articleCategory" class="article-category"></span>
           <h1 id="articleTitle" class="article-title"></h1>
           <div id="articleDate" class="article-meta"></div>
           <p id="articleDescription" class="article-description"></p>

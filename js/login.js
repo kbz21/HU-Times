@@ -1,4 +1,4 @@
-// login.js - Login page functionality
+
 (function() {
   'use strict';
 
@@ -12,10 +12,18 @@
   const passwordError = document.getElementById('passwordError');
   const errorMessage = document.getElementById('errorMessage');
 
+ 
+  document.body.style.paddingTop = '80px';
+
   function clearErrors() {
     usernameError.textContent = '';
     passwordError.textContent = '';
     errorMessage.style.display = 'none';
+  }
+
+  function setError(element, message) {
+    element.textContent = message;
+    element.style.display = 'block';
   }
 
   function validateForm() {
@@ -23,16 +31,30 @@
     let isValid = true;
 
     if (!usernameInput.value.trim()) {
-      usernameError.textContent = 'Username is required';
+      setError(usernameError, 'Username is required');
+      usernameInput.focus();
       isValid = false;
     }
 
     if (!passwordInput.value.trim()) {
-      passwordError.textContent = 'Password is required';
+      setError(passwordError, 'Password is required');
+      if (isValid) passwordInput.focus();
       isValid = false;
     }
 
     return isValid;
+  }
+
+  function showLoginError() {
+    errorMessage.textContent = 'Invalid username or password. Please try again.';
+    errorMessage.style.display = 'block';
+    passwordInput.value = '';
+    passwordInput.focus();
+    
+    
+    errorMessage.style.animation = 'none';
+    errorMessage.offsetHeight;
+    errorMessage.style.animation = 'shake 0.5s ease';
   }
 
   form.addEventListener('submit', function(e) {
@@ -46,15 +68,30 @@
     const password = passwordInput.value.trim();
 
     if (username === CORRECT_USERNAME && password === CORRECT_PASSWORD) {
+      
       window.location.href = 'admin.html';
     } else {
-      errorMessage.style.display = 'block';
-      errorMessage.textContent = 'Invalid username or password. Please try again.';
-      passwordInput.value = '';
-      passwordInput.focus();
+      showLoginError();
     }
   });
 
-  usernameInput.addEventListener('input', clearErrors);
-  passwordInput.addEventListener('input', clearErrors);
+ 
+  usernameInput.addEventListener('input', function() {
+    if (usernameError.textContent) {
+      usernameError.textContent = '';
+    }
+    if (errorMessage.style.display === 'block') {
+      errorMessage.style.display = 'none';
+    }
+  });
+
+  passwordInput.addEventListener('input', function() {
+    if (passwordError.textContent) {
+      passwordError.textContent = '';
+    }
+    if (errorMessage.style.display === 'block') {
+      errorMessage.style.display = 'none';
+    }
+  });
+
 })();

@@ -1,9 +1,11 @@
-// admin.js - Admin panel functionality
+
 (function() {
   'use strict';
 
   const form = document.getElementById('newsForm');
   const successMessage = document.getElementById('successMessage');
+
+  document.body.style.paddingTop = '80px';
 
   const fields = {
     title: document.getElementById('title'),
@@ -26,9 +28,9 @@
   };
 
   function clearErrors() {
-    Object.values(errors).forEach(error => {
-      if (error) error.textContent = '';
-    });
+    for (const key in errors) {
+      if (errors[key]) errors[key].textContent = '';
+    }
     successMessage.style.display = 'none';
   }
 
@@ -97,24 +99,26 @@
     e.preventDefault();
 
     if (validateForm()) {
-      successMessage.style.display = 'block';
+      successMessage.style.display = 'flex';
       form.reset();
       
-      setTimeout(() => {
-        successMessage.style.display = 'none';
-      }, 5000);
-
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      
+      setTimeout(function() {
+        successMessage.style.display = 'none';
+      }, 4000);
     }
   });
 
-  Object.values(fields).forEach(field => {
-    if (field) {
-      field.addEventListener('input', () => {
-        if (successMessage.style.display === 'block') {
+  // Clear success message on input
+  for (const key in fields) {
+    if (fields[key]) {
+      fields[key].addEventListener('input', function() {
+        if (successMessage.style.display === 'flex') {
           successMessage.style.display = 'none';
         }
       });
     }
-  });
+  }
+
 })();
