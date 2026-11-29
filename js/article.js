@@ -105,5 +105,5 @@
   }
 
   loadArticle();
-
+//by kb
 })();
